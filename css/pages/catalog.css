@@ -1,0 +1,129 @@
+        .catalog-section {
+            padding: 60px 8%;
+            min-height: 70vh;
+        }
+
+        .catalog-heading {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .catalog-heading h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 42px;
+            color: #4b383d;
+        }
+
+        .catalog-heading p {
+            color: #888;
+            margin-top: 10px;
+        }
+
+        .category-list {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 40px;
+        }
+
+        .category-list a {
+            text-decoration: none;
+            padding: 11px 22px;
+            border-radius: 30px;
+            background: #f8eeee;
+            color: #79565f;
+            transition: 0.3s;
+        }
+
+        .category-list a:hover,
+        .category-list a.active {
+            background: #d98fa5;
+            color: white;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 25px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            background: #f8eeee;
+        }
+
+        .product-info {
+            padding: 20px;
+        }
+
+        .product-info h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 21px;
+            margin-bottom: 8px;
+        }
+
+        .product-category {
+            color: #b77b8c;
+            font-size: 13px;
+            margin-bottom: 10px;
+        }
+
+        .product-description {
+            color: #777;
+            font-size: 14px;
+            line-height: 1.5;
+            min-height: 42px;
+        }
+
+        .product-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 18px;
+        }
+
+        .product-price {
+            font-size: 19px;
+            font-weight: 700;
+            color: #65434d;
+        }
+
+        .product-button {
+            background: #d98fa5;
+            color: white;
+            text-decoration: none;
+            padding: 9px 15px;
+            border-radius: 20px;
+            font-size: 13px;
+        }
+
+        .empty-catalog {
+            text-align: center;
+            color: #888;
+            padding: 50px 0;
+        }
+
+        @media(max-width: 600px) {
+            .catalog-section {
+                padding: 35px 5%;
+            }
+
+            .catalog-heading h1 {
+                font-size: 32px;
+            }
+        }

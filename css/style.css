@@ -1,0 +1,384 @@
+
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #fffaf7;
+    color: #40332f;
+}
+
+img {
+    display: block;
+    width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* HEADER */
+
+.header {
+    min-height: 90px;
+    padding: 20px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fffaf7;
+    border-bottom: 1px solid #f0e8e3;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 600;
+    letter-spacing: -2px;
+}
+
+.logo span {
+    color: #bd7880;
+}
+
+.navigation {
+    display: flex;
+    gap: 38px;
+}
+
+.navigation a {
+    font-size: 14px;
+    color: #665853;
+    transition: 0.3s;
+}
+
+.navigation a:hover {
+    color: #bd7880;
+}
+
+.header-button {
+    padding: 13px 24px;
+    background: #493832;
+    color: white;
+    font-size: 13px;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+.header-button:hover {
+    background: #bd7880;
+}
+
+
+/* HERO */
+
+.hero {
+    min-height: 610px;
+    padding: 65px 7%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.eyebrow {
+    color: #bd7880;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 5vw, 68px);
+    line-height: 1.17;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.hero h1 span,
+.section-heading h2 span,
+.about-text h2 span {
+    color: #bd7880;
+    font-style: italic;
+}
+
+.hero-description {
+    color: #8d7d75;
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 390px;
+    margin-bottom: 32px;
+}
+
+.main-button {
+    display: inline-block;
+    background: #493832;
+    color: white;
+    padding: 17px 29px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    background: #bd7880;
+    transform: translateY(-3px);
+}
+
+.hero-note {
+    margin-top: 40px;
+    font-size: 12px;
+    color: #9a8b83;
+}
+
+.hero-note span {
+    color: #bd7880;
+    margin-right: 8px;
+}
+
+.hero-image img {
+    height: 490px;
+    object-fit: cover;
+    border-radius: 190px 190px 5px 5px;
+}
+
+
+/* CATEGORIES */
+
+.categories {
+    padding: 85px 7%;
+    background: #f5eeea;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 40px;
+}
+
+.section-heading h2,
+.about-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 43px;
+    font-weight: 400;
+}
+
+.section-heading > p {
+    color: #8d7d75;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.category-card {
+    height: 380px;
+    position: relative;
+    overflow: hidden;
+}
+
+.category-card img {
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.category-card:hover img {
+    transform: scale(1.07);
+}
+
+.category-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 30px 24px;
+    color: white;
+    background: linear-gradient(transparent, rgba(0,0,0,0.65));
+}
+
+.category-overlay h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    font-weight: 400;
+    margin-bottom: 7px;
+}
+
+.category-overlay span {
+    font-size: 12px;
+}
+
+
+/* ABOUT */
+
+.about {
+    padding: 100px 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 90px;
+}
+
+.about-image img {
+    height: 460px;
+    object-fit: cover;
+}
+
+.about-text h2 {
+    font-size: 50px;
+    line-height: 1.3;
+    margin-bottom: 25px;
+}
+
+.about-text > p:not(.eyebrow) {
+    color: #8d7d75;
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 30px;
+}
+
+.text-link {
+    color: #bd7880;
+    font-size: 13px;
+    border-bottom: 1px solid #bd7880;
+    padding-bottom: 7px;
+}
+
+
+/* ADVANTAGES */
+
+.advantages {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 65px 8%;
+    background: #f5eeea;
+    text-align: center;
+    gap: 35px;
+}
+
+.advantage-item span {
+    font-size: 35px;
+    color: #bd7880;
+}
+
+.advantage-item h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-weight: 400;
+    margin: 15px 0;
+}
+
+.advantage-item p {
+    font-size: 13px;
+    color: #8d7d75;
+}
+
+
+/* FOOTER */
+
+.footer {
+    background: #493832;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+    line-height: 2;
+}
+
+.footer h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 22px 5%;
+    }
+
+    .navigation {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 45px 6%;
+        gap: 35px;
+    }
+
+    .hero-image img {
+        height: 370px;
+        border-radius: 150px 150px 5px 5px;
+    }
+
+    .section-heading {
+        flex-direction: column;
+        align-items: start;
+        gap: 15px;
+    }
+
+    .section-heading h2 {
+        font-size: 35px;
+    }
+
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .category-card {
+        height: 350px;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+        padding: 65px 7%;
+        gap: 35px;
+    }
+
+    .about-image img {
+        height: 350px;
+    }
+
+    .about-text h2 {
+        font-size: 40px;
+    }
+
+    .advantages {
+        grid-template-columns: 1fr;
+    }
+
+    .header-button {
+        display: none;
+    }
+}
+
+/* На телефоне кнопка «Выйти» тоже нужна */
+@media (max-width: 768px) {
+    .header-button {
+        display: inline-block;
+        padding: 9px 20px;
+    }
+}

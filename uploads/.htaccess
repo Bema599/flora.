@@ -1,0 +1,4 @@
+# В папке загрузок только картинки, скрипты не выполняются
+<FilesMatch "\.(php\d?|phtml|phar|cgi|pl|html?)$">
+    Require all denied
+</FilesMatch>

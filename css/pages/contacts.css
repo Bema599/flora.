@@ -1,0 +1,95 @@
+        .contacts-section {
+            padding: 60px 8%;
+            min-height: 70vh;
+            font-family: 'DM Sans', sans-serif;
+        }
+
+        .contacts-heading {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        /* Заголовок как на странице корзины */
+        .contacts-heading h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 40px;
+            color: #4b383d;
+        }
+
+        .contacts-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .contacts-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        .contact-card {
+            background: #fdf5f6;
+            border-radius: 15px;
+            padding: 30px;
+            display: flex;
+            align-items: flex-start;
+            gap: 18px;
+            transition: 0.3s;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-3px);
+        }
+
+        .contact-icon {
+            width: 48px;
+            height: 48px;
+            min-width: 48px;
+            border-radius: 50%;
+            background: #f8eeee;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+        }
+
+        .contact-info h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 21px;
+            color: #4b383d;
+            margin-bottom: 10px;
+        }
+
+        .contact-info p {
+            color: #888;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .contact-info a {
+            color: #a66c7e;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact-info a:hover {
+            color: #d98fa5;
+        }
+
+        @media (max-width: 650px) {
+            .contacts-section {
+                padding: 35px 5%;
+            }
+
+            .contacts-heading h1 {
+                font-size: 32px;
+            }
+
+            .contacts-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-card {
+                padding: 22px;
+            }
+        }

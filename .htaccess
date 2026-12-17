@@ -1,0 +1,5 @@
+# Дампы базы, архивы и документация не должны скачиваться с сайта
+<FilesMatch "\.(sql|zip|md|log|bak)$">
+    Require all denied
+</FilesMatch>
+Options -Indexes

@@ -1,0 +1,102 @@
+        .details-section {
+            padding: 70px 8%;
+            min-height: 70vh;
+        }
+
+        .details-container {
+            max-width: 1000px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+            background: white;
+            padding: 30px;
+            border-radius: 22px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.06);
+        }
+
+        .details-image img {
+            width: 100%;
+            height: 430px;
+            object-fit: cover;
+            border-radius: 16px;
+            background: #f8eeee;
+        }
+
+        .details-info .category {
+            color: #b77b8c;
+            margin-bottom: 15px;
+        }
+
+        .details-info h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 36px;
+            color: #4b383d;
+            margin-bottom: 20px;
+        }
+
+        .details-info .description {
+            color: #777;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .details-price {
+            font-size: 28px;
+            font-weight: 700;
+            color: #65434d;
+            margin-bottom: 15px;
+        }
+
+        .stock {
+            color: #648b6c;
+            margin-bottom: 25px;
+        }
+
+        .quantity-label {
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .quantity-input {
+            width: 90px;
+            padding: 12px;
+            border: 1px solid #e5cbd2;
+            border-radius: 10px;
+            font-size: 16px;
+        }
+
+        .add-button {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 14px 30px;
+            border: none;
+            border-radius: 30px;
+            background: #d98fa5;
+            color: white;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        .add-button:hover {
+            background: #c47790;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 25px;
+            color: #a66c7e;
+            text-decoration: none;
+        }
+
+        @media(max-width: 750px) {
+            .details-container {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+
+            .details-image img {
+                height: 300px;
+            }
+        }

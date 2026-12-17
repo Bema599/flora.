@@ -1,0 +1,167 @@
+        .profile-section {
+            padding: 60px 8%;
+            min-height: 70vh;
+            font-family: 'DM Sans', sans-serif;
+        }
+
+        .profile-heading {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .profile-heading h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 38px;
+            color: #4b383d;
+        }
+
+        .profile-container {
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        .profile-card {
+            background: #fdf5f6;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 25px;
+        }
+
+        .profile-card h2 {
+            font-family: 'Playfair Display', serif;
+            color: #4b383d;
+            font-size: 25px;
+            margin-bottom: 25px;
+        }
+
+        .profile-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .profile-field {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .profile-field.full {
+            grid-column: 1 / -1;
+        }
+
+        .profile-field label {
+            color: #79565f;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .profile-field input,
+        .profile-field select {
+            width: 100%;
+            padding: 13px 15px;
+            border: 1px solid #e5cbd2;
+            border-radius: 8px;
+            outline: none;
+            background: white;
+            color: #4b383d;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 14px;
+        }
+
+        .profile-field input:focus,
+        .profile-field select:focus {
+            border-color: #d98fa5;
+        }
+
+        .profile-button {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 13px 28px;
+            border: none;
+            border-radius: 8px;
+            background: #d98fa5;
+            color: white;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .profile-button:hover {
+            background: #c77b93;
+        }
+
+        .profile-message {
+            max-width: 850px;
+            margin: 0 auto 20px;
+            padding: 14px 18px;
+            border-radius: 8px;
+            background: #f8eeee;
+            color: #79565f;
+            text-align: center;
+        }
+
+        .profile-error {
+            background: #fff0f0;
+            color: #b84c4c;
+        }
+
+        .profile-saved-card {
+            background: white;
+            border: 1px solid #e5cbd2;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+            color: #79565f;
+            line-height: 1.8;
+        }
+
+        .profile-saved-card strong {
+            color: #4b383d;
+        }
+
+        .profile-delete-button {
+            padding: 10px 20px;
+            border: 1px solid #d98fa5;
+            border-radius: 8px;
+            background: white;
+            color: #c77b93;
+            cursor: pointer;
+            font-family: 'DM Sans', sans-serif;
+            font-weight: 600;
+        }
+
+        .profile-delete-button:hover {
+            background: #f8eeee;
+        }
+
+        .profile-note {
+            margin-top: 15px;
+            color: #888;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 600px) {
+            .profile-section {
+                padding: 35px 5%;
+            }
+
+            .profile-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .profile-field.full {
+                grid-column: auto;
+            }
+
+            .profile-card {
+                padding: 20px;
+            }
+
+            .profile-heading h1 {
+                font-size: 32px;
+            }
+        }

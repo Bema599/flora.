@@ -1,0 +1,351 @@
+
+/* ОСНОВНАЯ СТРАНИЦА */
+
+.order-history {
+    max-width: 950px;
+    margin: 65px auto;
+    padding: 0 20px 70px;
+    font-family: 'DM Sans', sans-serif;
+    color: #40332f;
+}
+
+/* ЗАГОЛОВОК */
+
+.history-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.history-heading h1 {
+    font-family: 'Playfair Display', serif;
+     font-size: 42px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: #493832;
+    margin-bottom: 8px;
+}
+
+.history-heading p {
+    font-size: 14px;
+    color: #665853;
+}
+
+.history-count {
+    display: inline-block;
+    margin-top: 17px;
+    padding: 9px 20px;
+    background: #f9eff1;
+    color: #bd7880;
+    border-radius: 25px;
+    font-size: 13px;
+}
+
+/* КАРТОЧКА ЗАКАЗА */
+
+.order-card {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 22px rgba(73, 56, 50, 0.07);
+    transition: 0.3s;
+}
+
+.order-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(73, 56, 50, 0.11);
+}
+
+.order-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-bottom: 18px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #f0e8e3;
+}
+
+.order-top h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 600;
+    color: #493832;
+}
+
+/* СТАТУС */
+
+.order-status {
+    display: inline-block;
+    padding: 9px 16px;
+    border-radius: 25px;
+    background: #f9eff1;
+    color: #bd7880;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.order-status.completed {
+    background: #eaf3e9;
+    color: #57815b;
+}
+
+.order-status.cancelled {
+    background: #f8e9e7;
+    color: #b45f59;
+}
+
+/* ОТСЛЕЖИВАНИЕ ЗАКАЗА */
+
+.tracking {
+    margin: 25px 0 30px;
+    padding: 22px 18px;
+    background: #fffaf7;
+    border-radius: 14px;
+}
+
+.tracking h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    color: #493832;
+    margin-bottom: 25px;
+}
+
+.tracking-steps {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    gap: 8px;
+}
+
+.tracking-steps::before {
+    content: "";
+    position: absolute;
+    top: 15px;
+    left: 16%;
+    right: 16%;
+    height: 3px;
+    background: #e9ddd8;
+}
+
+.tracking-step {
+    position: relative;
+    z-index: 1;
+    width: 33.33%;
+    text-align: center;
+}
+
+.step-circle {
+    width: 32px;
+    height: 32px;
+    margin: 0 auto 10px;
+    border-radius: 50%;
+    background: #e9ddd8;
+    color: #8d7d75;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.tracking-step.active .step-circle {
+    background: #bd7880;
+    color: #ffffff;
+}
+
+.tracking-step.completed-step .step-circle {
+    background: #57815b;
+    color: #ffffff;
+}
+
+.step-title {
+    font-size: 12px;
+    color: #99877e;
+    line-height: 1.4;
+}
+
+.tracking-step.active .step-title,
+.tracking-step.completed-step .step-title {
+    color: #493832;
+    font-weight: 600;
+}
+
+.cancelled-message {
+    padding: 15px;
+    background: #f8e9e7;
+    border-radius: 10px;
+    color: #b45f59;
+    font-size: 14px;
+    margin: 20px 0;
+}
+
+/* ИНФОРМАЦИЯ О ЗАКАЗЕ */
+
+.order-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 13px;
+    margin-bottom: 25px;
+}
+
+.info-item {
+    padding: 14px 16px;
+    background: #fffaf7;
+    border-radius: 10px;
+}
+
+.info-item strong {
+    display: block;
+    color: #99877e;
+    font-size: 12px;
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+.info-item span {
+    color: #493832;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+/* ТОВАРЫ */
+
+.products-heading {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: #493832;
+    margin-bottom: 12px;
+}
+
+.order-product {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 13px 0;
+    border-bottom: 1px solid #f0e8e3;
+    font-size: 14px;
+    color: #665853;
+}
+
+.order-product span:last-child {
+    font-weight: 600;
+    color: #493832;
+    white-space: nowrap;
+}
+
+/* ОБЩАЯ СУММА */
+
+.order-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 22px;
+    padding: 20px;
+    background: #fcf4f5;
+    border-radius: 12px;
+}
+
+.order-total span {
+    color: #493832;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.order-total strong {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 600;
+    color: #493832;
+}
+
+/* ПУСТАЯ ИСТОРИЯ */
+
+.empty-orders {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 65px 20px;
+    text-align: center;
+    box-shadow: 0 5px 22px rgba(73, 56, 50, 0.07);
+}
+
+.empty-icon {
+    font-size: 48px;
+    margin-bottom: 18px;
+}
+
+.empty-orders h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 600;
+    color: #493832;
+    margin-bottom: 12px;
+}
+
+.empty-orders p {
+    color: #8d7d75;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.catalog-link {
+    display: inline-block;
+    padding: 14px 27px;
+    background: #df8fa7;
+    color: #ffffff;
+    border-radius: 30px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.catalog-link:hover {
+    background: #bd7880;
+    transform: translateY(-2px);
+}
+
+/* МОБИЛЬНАЯ ВЕРСИЯ */
+
+@media (max-width: 768px) {
+
+    .order-history {
+        margin: 40px auto;
+        padding: 0 15px 45px;
+    }
+
+    .order-card {
+        padding: 20px;
+    }
+
+    .order-info {
+        grid-template-columns: 1fr;
+    }
+
+    .order-top h2 {
+        font-size: 22px;
+    }
+
+    .order-product {
+        font-size: 13px;
+    }
+
+    .order-total strong {
+        font-size: 20px;
+    }
+
+    .tracking {
+        padding: 18px 10px;
+    }
+
+    .tracking-steps::before {
+        left: 17%;
+        right: 17%;
+    }
+
+    .step-title {
+        font-size: 10px;
+    }
+}
+
