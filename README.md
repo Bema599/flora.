@@ -1,3 +1,7 @@
+
+<img width="1862" height="908" alt="изображение" src="https://github.com/user-attachments/assets/2fa3f6ea-7560-4b8b-aa3b-85c5a86d6abd" />
+
+
 # Flora — интернет-магазин цветов
 
 PHP + MySQL/MariaDB, без сторонних библиотек. Клиентская часть — `guest/`, панель администратора — `admin/`.
